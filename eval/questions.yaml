@@ -1,0 +1,18 @@
+
+#Answerable, direct wording (retrieval should find these easily):
+
+What are the three stages under IFRS 9 impairment, and what triggers a move from Stage 1 to Stage 2? Expected source: IFRS 9 standard or a public summary of its impairment section.
+How is expected credit loss defined under IFRS 9? Expected source: IFRS 9 impairment section.
+What does PD, LGD and EAD each measure in credit risk? Expected source: Basel framework, credit risk definitions.
+What is the difference between the standardised approach and the IRB approach for credit risk capital? Expected source: Basel framework or EBA IRB guidance.
+What is downturn LGD and why is it used? Expected source: EBA guidelines on PD estimation and LGD estimation.
+What is a significant increase in credit risk (SICR)? Expected source: IFRS 9 impairment section.
+What is the use test in IRB models? Expected source: EBA IRB guidance or CRR text.
+
+# Answerable, paraphrased (same facts, different words; this is where keyword search alone starts failing and embeddings earn their place):
+When does a loan stop carrying only one year of expected losses and start carrying losses for its whole remaining life? Expected source: IFRS 9 staging, same pages as question 1.
+
+Why might a bank be required to assume worse recoveries on defaulted loans than its recent history shows? Expected source: downturn LGD, same pages as question 5.
+
+# Refusal test (the correct behaviour is "the documents do not say"):
+What PD does ABN AMRO assign to its Dutch mortgage portfolio? Expected behaviour: refuse. No public document in the corpus answers this, and the system must say so instead of inventing a number. This one question is your governance story in interviews.
